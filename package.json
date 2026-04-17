@@ -1,0 +1,16 @@
+{
+  "name": "ecommerce-backend-sample",
+  "version": "1.0.0",
+  "description": "Sample e-commerce backend for testing GitHub webhook AST generation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": ["typescript", "ecommerce", "backend", "sample"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
