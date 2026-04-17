@@ -14,6 +14,11 @@ export interface CreateUserDTO {
 
 export type UserRole = 'admin' | 'customer' | 'seller';
 
+export interface UpdateUserDTO {
+  name?: string;
+  email?: string;
+}
+
 export class UserModel implements User {
   id: string;
   email: string;
@@ -42,5 +47,14 @@ export class UserModel implements User {
   updateName(newName: string): void {
     this.name = newName;
     this.updatedAt = new Date();
+  }
+
+  updateEmail(newEmail: string): void {
+    this.email = newEmail;
+    this.updatedAt = new Date();
+  }
+
+  isSeller(): boolean {
+    return this.role === 'seller';
   }
 }
